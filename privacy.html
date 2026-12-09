@@ -66,7 +66,7 @@
       </div>
 
       <h1>App Privacy Policy</h1>
-      <p class="effective">Effective: May 1, 2025 &nbsp;·&nbsp; Last updated: November 2026 &nbsp;·&nbsp; Allen Rogers / Webeuseful</p>
+      <p class="effective">Effective: May 1, 2025 &nbsp;·&nbsp; Last updated: December 2026 &nbsp;·&nbsp; Allen Rogers / Webeuseful</p>
 
       <h2>Most of Our Apps — No Data Collected</h2>
       <p>For the majority of our apps, we respect your privacy completely:</p>
@@ -160,22 +160,47 @@
           to remove it, and use it only for Sprout updates.</li>
       </ul>
 
-      <h2>Breakthrough30 — Restore Access &amp; Reminders</h2>
-      <p>Your reading progress and sealed days stay on your device. Two optional
-        features store data on our servers:</p>
+      <h2 id="breakthrough30">Breakthrough30</h2>
+      <p>Covers the iPhone and iPad app, the Android app, and the web app at
+        breakthrough30.webeuseful.com. There is no account or sign-in. Your
+        reading progress, sealed days, audio speed, reminder settings and
+        downloaded audio stay on your device. Breakthrough30 uses no analytics or
+        advertising SDKs, trackers, or third-party scripts.</p>
       <ul>
-        <li><strong>Restore access</strong>: if you subscribe on the web, we
-          store the email address from your checkout together with a
-          subscription-active flag, so you can re-unlock the devotional on
-          another device by entering that email. The flag is updated
-          automatically if the subscription is cancelled. Restore is email-only
-          and unlocks shared devotional content — it does not expose any
-          personal data.</li>
-        <li><strong>Daily reminder notifications</strong> (optional, opt-in): if
-          you enable reminders, we store your browser's push subscription (its
-          endpoint and encryption keys), your preferred reminder hour, and your
-          current day number (1–30) so reminders match where you are in the
-          journey. Turning reminders off deletes the subscription.</li>
+        <li><strong>Feedback</strong> (optional): if you send feedback from
+          inside the app, we store the category, your message, the name you
+          choose to give, and your current day (1–30), so we can reply and
+          improve the devotional. On iPhone and iPad this is the only
+          information the app sends us about you.</li>
+        <li><strong>Subscriptions</strong>: Payments are handled by Stripe
+          (web), Google Play (Android), and Apple through the App Store (iPhone
+          and iPad). We never see your card number, and we receive no name,
+          email or payment details from Apple or Google. If you subscribe on
+          the web, we store the email address from your checkout with a
+          subscription-active flag, so you can restore access on another device
+          by entering that email; the flag updates automatically if you cancel.
+          On Android, the app sends the purchase token to our server so we can
+          verify it with Google.</li>
+        <li><strong>Daily reminders</strong> (optional): on iPhone and iPad,
+          reminders are scheduled on your device and nothing is sent to us. On
+          the web, if you turn reminders on, we store your browser's push
+          subscription (its endpoint and encryption keys), your reminder hour
+          and your current day, so reminders match where you are.</li>
+        <li><strong>Narrated audio</strong>: Narrated audio is created with
+          ElevenLabs from the devotional text only. No information about you is
+          sent to ElevenLabs.</li>
+        <li><strong>Storage and retention</strong>: feedback, subscriber and
+          reminder records are stored in our Supabase database; the website and
+          API run on Vercel. Feedback and subscriber records are kept until you
+          ask us to delete them (when a subscription ends, its record is marked
+          inactive rather than deleted). A reminder subscription is deleted
+          when you turn reminders off, or when your browser's push service
+          reports it is no longer valid. To have your records deleted, email
+          <a href="mailto:allen@webeuseful.com">allen@webeuseful.com</a>.</li>
+        <li><strong>Children</strong>: Breakthrough30 is rated 4+ and suitable
+          for all ages. We do not knowingly collect personal information from
+          children under 13; if you believe a child has sent us feedback, email
+          us and we will delete it.</li>
       </ul>
 
       <hr class="divider" />
